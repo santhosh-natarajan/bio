@@ -1,719 +1,359 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
-  <meta charset="utf-8" />
-  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Santhosh Natarajan · AI Product Engineer</title>
+<meta name="description" content="Santhosh Natarajan: Technical Lead and AI Product Engineer in Coimbatore, India. Ships GenAI products end to end with LangGraph, Claude, Gemini and local LLMs.">
+<meta name="author" content="Santhosh Natarajan">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f7f6f2" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#121314" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://santhosh-natarajan.github.io/bio/">
+<link rel="icon" href="assets/img/favicon.png">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="alternate" type="text/plain" href="llms.txt" title="llms.txt">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Santhosh Natarajan · AI Product Engineer">
+<meta property="og:description" content="Technical Lead shipping GenAI products end to end: agentic workflows, tool-calling assistants and local-LLM apps.">
+<meta property="og:url" content="https://santhosh-natarajan.github.io/bio/">
+<meta property="og:image" content="https://santhosh-natarajan.github.io/bio/assets/img/me.png">
+<script>
+  (function () {
+    var t = null;
+    try { t = localStorage.getItem("theme"); } catch (e) {}
+    if (t !== "light" && t !== "dark") t = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+    document.documentElement.dataset.theme = t;
+  })();
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": "https://santhosh-natarajan.github.io/bio/#person",
+  "name": "Santhosh Natarajan",
+  "alternateName": "Santhosh N",
+  "jobTitle": "Technical Lead · AI Product Engineer",
+  "description": "Technical Lead with 9+ years building production software, now shipping GenAI products end to end: agentic LangGraph workflows on Claude and Gemini, tool-calling assistants and local-LLM apps.",
+  "url": "https://santhosh-natarajan.github.io/bio/",
+  "image": "https://santhosh-natarajan.github.io/bio/assets/img/me.png",
+  "email": "mailto:santhosh.swengineer@gmail.com",
+  "address": { "@type": "PostalAddress", "addressLocality": "Coimbatore", "addressRegion": "Tamil Nadu", "addressCountry": "IN" },
+  "worksFor": { "@type": "Organization", "name": "Softworks Technologies", "url": "https://softworkstech.com/" },
+  "alumniOf": { "@type": "CollegeOrUniversity", "name": "KG College of Arts and Science, Coimbatore" },
+  "hasCredential": { "@type": "EducationalOccupationalCredential", "credentialCategory": "degree", "name": "M.Sc. Software Systems" },
+  "knowsAbout": ["Generative AI", "LLM agents", "LangGraph", "LangChain", "LangSmith", "Claude API", "Google Gemini", "Ollama", "Tool calling", "LLM evaluation", "Microsoft Bot Framework", "Node.js", "TypeScript", "Python", "React", "Angular", "NestJS", "PostgreSQL", "MongoDB", "Supabase", "Azure", "Playwright"],
+  "sameAs": [
+    "https://www.linkedin.com/in/santhosh-natarajan-0b67847a/",
+    "https://github.com/santhosh-natarajan",
+    "https://www.npmjs.com/package/sn-navbar-b",
+    "https://stackoverflow.com/users/8854490/sanzmalz",
+    "https://medium.com/@santhosh.swengineer"
+  ]
+}
+</script>
+<style>
+  :root {
+    --font: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    --mono: ui-monospace, "SF Mono", "Cascadia Code", Consolas, monospace;
+    --radius: 14px;
+    --max: 1080px;
+  }
+  [data-theme="light"] {
+    --bg: #f7f6f2; --surface: #ffffff; --surface-2: #efede6; --text: #17181a; --muted: #5d6066;
+    --line: #e2dfd6; --accent: #2f5bd3; --accent-soft: #e6ecfb; --good: #1f7a4d;
+  }
+  [data-theme="dark"] {
+    --bg: #121314; --surface: #1a1c1e; --surface-2: #222528; --text: #eceae4; --muted: #a2a5ab;
+    --line: #2d3034; --accent: #8aa8ff; --accent-soft: #1f2a44; --good: #6cc69a;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; scroll-padding-top: 72px; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.6 var(--font); -webkit-font-smoothing: antialiased; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+  .wrap { max-width: var(--max); margin: 0 auto; padding: 0 24px; }
+  .skip { position: absolute; left: -9999px; }
+  .skip:focus { left: 16px; top: 12px; background: var(--surface); padding: 8px 12px; z-index: 10; }
 
-  <title>Santhosh Natarajan</title>
-  <meta content="" name="description" />
-  <meta content="" name="keywords" />
+  header.top { position: sticky; top: 0; z-index: 5; background: color-mix(in srgb, var(--bg) 86%, transparent); backdrop-filter: saturate(1.4) blur(10px); border-bottom: 1px solid var(--line); }
+  header.top .wrap { display: flex; align-items: center; gap: 16px; height: 60px; }
+  .brand { font-weight: 700; color: var(--text); letter-spacing: -.01em; white-space: nowrap; }
+  .brand:hover { text-decoration: none; }
+  nav.links { display: flex; gap: 4px; margin-left: auto; overflow-x: auto; scrollbar-width: none; }
+  nav.links a { color: var(--muted); font-size: 14px; padding: 6px 10px; border-radius: 8px; white-space: nowrap; }
+  nav.links a:hover { color: var(--text); background: var(--surface-2); text-decoration: none; }
+  .theme-btn { flex: none; width: 36px; height: 36px; display: grid; place-items: center; border: 1px solid var(--line); background: var(--surface); color: var(--text); border-radius: 10px; cursor: pointer; }
+  .theme-btn svg { width: 18px; height: 18px; }
+  [data-theme="light"] .icon-sun, [data-theme="dark"] .icon-moon { display: none; }
+  @media (max-width: 760px) { nav.links { display: none; } .theme-btn { margin-left: auto; } }
 
-  <!-- Favicons -->
-  <link href="assets/img/favicon.png" rel="icon" />
-  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon" />
+  section { padding: 72px 0; border-bottom: 1px solid var(--line); }
+  section:last-of-type { border-bottom: 0; }
+  .eyebrow { font: 600 12px/1 var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--accent); margin: 0 0 12px; }
+  h1, h2, h3 { line-height: 1.15; letter-spacing: -.02em; margin: 0; }
+  h2 { font-size: clamp(26px, 3.2vw, 34px); margin-bottom: 28px; }
+  h3 { font-size: 18px; letter-spacing: -.01em; }
+  p { margin: 0 0 12px; }
+  .muted { color: var(--muted); }
 
-  <!-- Google Fonts -->
-  <link
-    href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Raleway:300,300i,400,400i,500,500i,600,600i,700,700i|Poppins:300,300i,400,400i,500,500i,600,600i,700,700i"
-    rel="stylesheet" />
+  .hero { padding: 88px 0 72px; }
+  .hero-grid { display: grid; grid-template-columns: 1fr auto; gap: 40px; align-items: center; }
+  .hero h1 { font-size: clamp(36px, 6vw, 60px); font-weight: 750; }
+  .hero h1 span { color: var(--accent); }
+  .hero .lead { font-size: clamp(17px, 1.6vw, 19px); color: var(--muted); max-width: 640px; margin: 20px 0 28px; }
+  .avatar { width: 168px; height: 168px; border-radius: 50%; background: var(--surface-2); border: 1px solid var(--line); object-fit: cover; }
+  .ctas { display: flex; flex-wrap: wrap; gap: 10px; }
+  .btn { display: inline-flex; align-items: center; gap: 8px; padding: 10px 16px; border-radius: 10px; font-weight: 600; font-size: 15px; border: 1px solid var(--line); color: var(--text); background: var(--surface); }
+  .btn:hover { text-decoration: none; border-color: var(--muted); }
+  .btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+  [data-theme="dark"] .btn.primary { color: #0d1220; }
+  .metrics { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-top: 48px; }
+  .metric { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px; }
+  .metric b { display: block; font-size: 28px; letter-spacing: -.02em; font-variant-numeric: tabular-nums; }
+  .metric span { color: var(--muted); font-size: 14px; }
+  @media (max-width: 760px) { .hero-grid { grid-template-columns: 1fr; } .avatar { width: 96px; height: 96px; order: -1; } .metrics { grid-template-columns: repeat(2, 1fr); } }
 
-  <!-- Vendor CSS Files -->
-  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet" />
-  <link href="assets/vendor/icofont/icofont.min.css" rel="stylesheet" />
-  <link href="assets/vendor/remixicon/remixicon.css" rel="stylesheet" />
-  <link href="assets/vendor/owl.carousel/assets/owl.carousel.min.css" rel="stylesheet" />
-  <link href="assets/vendor/boxicons/css/boxicons.min.css" rel="stylesheet" />
-  <link href="assets/vendor/venobox/venobox.css" rel="stylesheet" />
+  .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(310px, 1fr)); gap: 16px; }
+  .card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px; display: flex; flex-direction: column; gap: 10px; }
+  .card .meta { font: 500 12px/1.4 var(--mono); color: var(--muted); text-transform: uppercase; letter-spacing: .06em; }
+  .card p { margin: 0; color: var(--muted); font-size: 15px; }
+  .stat-row { display: flex; flex-wrap: wrap; gap: 8px; }
+  .stat { font-size: 13px; font-weight: 600; padding: 4px 10px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); }
+  .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: auto; padding-top: 6px; }
+  .tag { font: 12px/1.6 var(--mono); padding: 1px 8px; border: 1px solid var(--line); border-radius: 6px; color: var(--muted); }
+  .card a.more { font-size: 14px; font-weight: 600; }
 
-  <!-- Template Main CSS File -->
-  <link href="assets/css/style.css" rel="stylesheet" />
+  .principles { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 24px; }
+  .principle { border-top: 2px solid var(--accent); padding-top: 14px; }
+  .principle p { color: var(--muted); font-size: 15px; margin-top: 6px; }
 
-  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css" />
-  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
-  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+  .timeline { list-style: none; margin: 0; padding: 0; position: relative; }
+  .timeline::before { content: ""; position: absolute; left: 7px; top: 6px; bottom: 6px; width: 2px; background: var(--line); }
+  .timeline > li { position: relative; padding: 0 0 36px 36px; }
+  .timeline > li:last-child { padding-bottom: 0; }
+  .timeline > li::before { content: ""; position: absolute; left: 0; top: 5px; width: 16px; height: 16px; border-radius: 50%; background: var(--bg); border: 2px solid var(--accent); }
+  .tl-head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 16px; align-items: baseline; }
+  .tl-when { font: 13px/1.4 var(--mono); color: var(--muted); }
+  .tl-role { color: var(--muted); margin: 4px 0 10px; font-size: 15px; }
+  .timeline ul { margin: 0; padding-left: 18px; color: var(--muted); font-size: 15px; }
+  .timeline ul li { margin-bottom: 4px; }
+  .timeline ul li b { color: var(--text); font-weight: 600; }
 
-  <!-- =======================================================
-  * Template Name: Personal - v2.5.1
-  * Template URL: https://bootstrapmade.com/personal-free-resume-bootstrap-template/
-  * Author: BootstrapMade.com
-  * License: https://bootstrapmade.com/license/
-  ======================================================== -->
+  .toolbox { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 16px; }
+  .tool-group { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px 20px; }
+  .tool-group h3 { font-size: 15px; margin-bottom: 10px; }
+
+  .contact { display: grid; grid-template-columns: 1.2fr 1fr; gap: 32px; align-items: start; }
+  .contact-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+  .contact-list a { display: flex; justify-content: space-between; gap: 12px; padding: 14px 16px; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; color: var(--text); font-weight: 600; }
+  .contact-list a span { color: var(--muted); font-weight: 400; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .contact-list a:hover { text-decoration: none; border-color: var(--accent); }
+  @media (max-width: 760px) { .contact { grid-template-columns: 1fr; } section { padding: 56px 0; } }
+
+  footer { padding: 28px 0 40px; color: var(--muted); font-size: 14px; }
+  footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; }
+</style>
 </head>
-
 <body>
-  <!-- ======= Header ======= -->
-  <header id="header" class="header-tops">
-    <div class="container">
-      <h1><a href="index.html">Santhosh Natarajan</a></h1>
-      <!-- Uncomment below if you prefer to use an image logo -->
-      <!-- <a href="index.html" class="mr-auto"><img src="assets/img/logo.png" alt="" class="img-fluid"></a> -->
-      <h2>
-        I'm a passionate <span>Software Engineer </span> from Coimbatore
-      </h2>
+<a class="skip" href="#main">Skip to content</a>
 
-      <nav class="nav-menu d-none d-lg-block">
-        <ul>
-          <li class="active"><a href="#header">Home</a></li>
-          <li><a href="#about">About</a></li>
-          <li><a href="#services">Education</a></li>
-          <li><a href="profession.html">Profession</a></li>
-          <!-- <li><a href="#projects">Projects</a></li> -->
-          <li><a href="#resume">Resume</a></li>
-          <li><a href="#contact">Contact</a></li>
-        </ul>
-      </nav>
-      <!-- .nav-menu -->
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top">Santhosh Natarajan</a>
+    <nav class="links" aria-label="Sections">
+      <a href="#work">Work</a>
+      <a href="#how">How I work</a>
+      <a href="#experience">Experience</a>
+      <a href="#toolbox">Toolbox</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="theme-btn" type="button" id="theme-toggle" aria-label="Toggle light and dark theme">
+      <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+    </button>
+  </div>
+</header>
 
-      <div class="social-links">
-        <a href="https://github.com/santhosh-natarajan" class="twitter" target="blank"><i
-            class="icofont-github"></i></a>
-        <!-- <a href="#" class="facebook"><i class="icofont-facebook"></i></a> -->
-        <a href="https://stackoverflow.com/users/8854490/sanzmalz" class="instagram" target="blank"><i
-            class="icofont-stack-overflow"></i></a>
-        <a href="https://santhosh-natarajan.blogspot.com" class="google-plus" target="blank"><i
-            class="icofont-blogger"></i></a>
-        <a href="https://www.linkedin.com/in/santhosh-natarajan-0b67847a/" class="linkedin" target="blank"><i
-            class="icofont-linkedin"></i></a>
-        <a href="https://medium.com/@santhosh.swengineer" class="linkedin" target="blank" title="medium"><i
-            class="icofont-web"></i></a>
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <p class="eyebrow">Technical Lead · Coimbatore, India</p>
+          <h1>AI Product Engineer who ships <span>GenAI products</span> from idea to live users.</h1>
+          <p class="lead">9+ years building production software. Today I design and ship agentic LangGraph workflows on Claude and Gemini, tool-calling assistants that employees use every day, and local-LLM apps that keep data in-house.</p>
+          <div class="ctas">
+            <a class="btn primary" href="#work">See the work</a>
+            <a class="btn" href="assets/Santhosh_N_Resume.pdf" target="_blank" rel="noopener">Resume (PDF)</a>
+            <a class="btn" href="mailto:santhosh.swengineer@gmail.com">Email me</a>
+          </div>
+        </div>
+        <img class="avatar" src="assets/img/me.png" alt="Illustrated avatar of Santhosh" width="168" height="168">
+      </div>
+      <div class="metrics" role="list">
+        <div class="metric" role="listitem"><b>9+ yrs</b><span>building production software</span></div>
+        <div class="metric" role="listitem"><b>25+</b><span>employees on my Teams GenAI assistant</span></div>
+        <div class="metric" role="listitem"><b>+67%</b><span>recruiter throughput with AI screening</span></div>
+        <div class="metric" role="listitem"><b>₹0</b><span>LLM API cost for 25+ daily Checkin users</span></div>
       </div>
     </div>
-  </header>
-  <!-- End Header -->
-
-  <!-- ======= About Section ======= -->
-  <section id="about" class="about">
-    <!-- ======= About Me ======= -->
-    <div class="about-me container">
-      <div class="section-title">
-        <h2>About</h2>
-        <p>about me</p>
-      </div>
-
-      <div class="row">
-        <div class="col-lg-4" data-aos="fade-right">
-          <img src="assets/img/me.png" class="img-fluid" alt="" />
-        </div>
-        <div class="col-lg-8 pt-4 pt-lg-0 content" data-aos="fade-left">
-          <h3>Software Engineer</h3>
-          <p>
-            Hi there! My name is Santhosh, passionate about learning new skills and creating software to make the world
-            a better place. I am a curious person and a fast learner, hard work doesn't scare me. My goal is to create
-            things that make a difference.
-          </p>
-          <p>
-            After 6 wonderful years working at <a href="https://www.pinnacleseven.com/">Pinnacle Seven Technologies</a>
-            now I'm a Software Engineer at <a href="https://softworkstech.com/">SFW Technologies</a>. Lately I've been
-            creating projects using Angular and I really love how flexible and powerful is. I'm always looking for new
-            possibilities to improve and I must acknowledge that it's likely I'm addicted to learning new things
-          </p>
-          <p>
-            I completed my master degree in software Systems at KG College Of
-            Arts And Science affiliated with bharathiar university. Started my
-            career as Intern software Engineer, And now i'm mid level software
-            engineer.
-          </p>
-          <div class="row">
-            <div class="col-lg-6">
-              <ul>
-                <li>
-                  <i class="icofont-rounded-right"></i>
-                  <strong>Birthday:</strong> 09 July 1995
-                </li>
-                <li>
-                  <i class="icofont-rounded-right"></i>
-                  <strong>Phone:</strong> +91 9566464807
-                </li>
-              </ul>
-            </div>
-            <div class="col-lg-6">
-              <ul>
-                <li>
-                  <i class="icofont-rounded-right"></i>
-                  <strong>Degree:</strong> M.Sc software Systems
-                </li>
-                <li>
-                  <i class="icofont-rounded-right"></i>
-                  <strong>Email:</strong> santhosh,swengineer@gmail.com
-                </li>
-              </ul>
-            </div>
-          </div>
-          <p>
-            Discovering the components of software, server management and
-            devops as I work in this industry continues to fascinate me while
-            increasing my passion for software development exponentially. The
-            world would never be short of problems to solve or applications to
-            build which makes me very happy. Hope to share my passion with you
-            soon.
-          </p>
-        </div>
-      </div>
-    </div>
-    <!-- End About Me -->
-
-    <!-- ======= Counts ======= -->
-    <!-- <div class="counts container">
-
-      <div class="row">
-
-        <div class="col-lg-3 col-md-6">
-          <div class="count-box">
-            <i class="icofont-simple-smile"></i>
-            <span data-toggle="counter-up">232</span>
-            <p>Happy Clients</p>
-          </div>
-        </div>
-
-        <div class="col-lg-3 col-md-6 mt-5 mt-md-0">
-          <div class="count-box">
-            <i class="icofont-document-folder"></i>
-            <span data-toggle="counter-up">521</span>
-            <p>Projects</p>
-          </div>
-        </div>
-
-        <div class="col-lg-3 col-md-6 mt-5 mt-lg-0">
-          <div class="count-box">
-            <i class="icofont-live-support"></i>
-            <span data-toggle="counter-up">1,463</span>
-            <p>Hours Of Support</p>
-          </div>
-        </div>
-
-        <div class="col-lg-3 col-md-6 mt-5 mt-lg-0">
-          <div class="count-box">
-            <i class="icofont-users-alt-5"></i>
-            <span data-toggle="counter-up">15</span>
-            <p>Hard Workers</p>
-          </div>
-        </div>
-
-      </div>
-
-    </div> -->
-    <!-- End Counts -->
-
-    <!-- ======= Skills  ======= -->
-    <div class="skills container">
-      <div class="section-title">
-        <h2>Skills</h2>
-      </div>
-
-      <div class="row skills-content">
-        <div class="col-lg-6">
-          <div class="progress">
-            <span class="skill">WordPress/CMS<i class="val">55%</i></span>
-            <div class="progress-bar-wrap">
-              <div class="progress-bar" role="progressbar" aria-valuenow="55" aria-valuemin="0" aria-valuemax="100">
-              </div>
-            </div>
-          </div>
-
-          <div class="progress">
-            <span class="skill">Javascript<i class="val">85%</i></span>
-            <div class="progress-bar-wrap">
-              <div class="progress-bar" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100">
-              </div>
-            </div>
-          </div>
-
-          <div class="progress">
-            <span class="skill">Angular 2+<i class="val">90%</i></span>
-            <div class="progress-bar-wrap">
-              <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100">
-              </div>
-            </div>
-          </div>
-
-          <div class="progress">
-            <span class="skill">Node JS<i class="val">75%</i></span>
-            <div class="progress-bar-wrap">
-              <div class="progress-bar" role="progressbar" aria-valuenow="55" aria-valuemin="0" aria-valuemax="100">
-              </div>
-            </div>
-          </div>
-
-          <div class="progress">
-            <span class="skill">Typescript<i class="val">80%</i></span>
-            <div class="progress-bar-wrap">
-              <div class="progress-bar" role="progressbar" aria-valuenow="55" aria-valuemin="0" aria-valuemax="100">
-              </div>
-            </div>
-          </div>
-
-          <div class="progress">
-            <span class="skill">VERSION CONTROL (GIT)<i class="val">90%</i></span>
-            <div class="progress-bar-wrap">
-              <div class="progress-bar" role="progressbar" aria-valuenow="55" aria-valuemin="0" aria-valuemax="100">
-              </div>
-            </div>
-          </div>
-
-          <div class="progress">
-            <span class="skill">Oddo<i class="val">80%</i></span>
-            <div class="progress-bar-wrap">
-              <div class="progress-bar" role="progressbar" aria-valuenow="55" aria-valuemin="0" aria-valuemax="100">
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="col-lg-6">
-          <div class="progress">
-            <span class="skill">HTML <i class="val">95%</i></span>
-            <div class="progress-bar-wrap">
-              <div class="progress-bar" role="progressbar" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100">
-              </div>
-            </div>
-          </div>
-
-          <div class="progress">
-            <span class="skill">CSS3 <i class="val">90%</i></span>
-            <div class="progress-bar-wrap">
-              <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100">
-              </div>
-            </div>
-          </div>
-
-          <div class="progress">
-            <span class="skill">SASS <i class="val">75%</i></span>
-            <div class="progress-bar-wrap">
-              <div class="progress-bar" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100">
-              </div>
-            </div>
-          </div>
-
-          <div class="progress">
-            <span class="skill">Photoshop <i class="val">75%</i></span>
-            <div class="progress-bar-wrap">
-              <div class="progress-bar" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100">
-              </div>
-            </div>
-          </div>
-
-          <div class="progress">
-            <span class="skill">MYSQL <i class="val">50%</i></span>
-            <div class="progress-bar-wrap">
-              <div class="progress-bar" role="progressbar" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100">
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-    <!-- End Skills -->
-
-    <!-- ======= Interests ======= -->
-    <!-- <div class="interests container">
-
-      <div class="section-title">
-        <h2>Interests</h2>
-      </div>
-
-      <div class="row">
-        <div class="col-lg-3 col-md-4">
-          <div class="icon-box">
-            <i class="ri-store-line" style="color: #ffbb2c;"></i>
-            <h3>Lorem Ipsum</h3>
-          </div>
-        </div>
-        <div class="col-lg-3 col-md-4 mt-4 mt-md-0">
-          <div class="icon-box">
-            <i class="ri-bar-chart-box-line" style="color: #5578ff;"></i>
-            <h3>Dolor Sitema</h3>
-          </div>
-        </div>
-        <div class="col-lg-3 col-md-4 mt-4 mt-md-0">
-          <div class="icon-box">
-            <i class="ri-calendar-todo-line" style="color: #e80368;"></i>
-            <h3>Sed perspiciatis</h3>
-          </div>
-        </div>
-        <div class="col-lg-3 col-md-4 mt-4 mt-lg-0">
-          <div class="icon-box">
-            <i class="ri-paint-brush-line" style="color: #e361ff;"></i>
-            <h3>Magni Dolores</h3>
-          </div>
-        </div>
-        <div class="col-lg-3 col-md-4 mt-4">
-          <div class="icon-box">
-            <i class="ri-database-2-line" style="color: #47aeff;"></i>
-            <h3>Nemo Enim</h3>
-          </div>
-        </div>
-        <div class="col-lg-3 col-md-4 mt-4">
-          <div class="icon-box">
-            <i class="ri-gradienter-line" style="color: #ffa76e;"></i>
-            <h3>Eiusmod Tempor</h3>
-          </div>
-        </div>
-        <div class="col-lg-3 col-md-4 mt-4">
-          <div class="icon-box">
-            <i class="ri-file-list-3-line" style="color: #11dbcf;"></i>
-            <h3>Midela Teren</h3>
-          </div>
-        </div>
-        <div class="col-lg-3 col-md-4 mt-4">
-          <div class="icon-box">
-            <i class="ri-price-tag-2-line" style="color: #4233ff;"></i>
-            <h3>Pira Neve</h3>
-          </div>
-        </div>
-        <div class="col-lg-3 col-md-4 mt-4">
-          <div class="icon-box">
-            <i class="ri-anchor-line" style="color: #b2904f;"></i>
-            <h3>Dirada Pack</h3>
-          </div>
-        </div>
-        <div class="col-lg-3 col-md-4 mt-4">
-          <div class="icon-box">
-            <i class="ri-disc-line" style="color: #b20969;"></i>
-            <h3>Moton Ideal</h3>
-          </div>
-        </div>
-        <div class="col-lg-3 col-md-4 mt-4">
-          <div class="icon-box">
-            <i class="ri-base-station-line" style="color: #ff5828;"></i>
-            <h3>Verdo Park</h3>
-          </div>
-        </div>
-        <div class="col-lg-3 col-md-4 mt-4">
-          <div class="icon-box">
-            <i class="ri-fingerprint-line" style="color: #29cc61;"></i>
-            <h3>Flavor Nivelanda</h3>
-          </div>
-        </div>
-      </div>
-
-    </div> -->
-    <!-- End Interests -->
-
-    <!-- ======= Testimonials ======= -->
-    <!-- <div class="testimonials container">
-
-      <div class="section-title">
-        <h2>Testimonials</h2>
-      </div>
-
-      <div class="owl-carousel testimonials-carousel">
-
-        <div class="testimonial-item">
-          <p>
-            <i class="bx bxs-quote-alt-left quote-icon-left"></i>
-            Proin iaculis purus consequat sem cure digni ssim donec porttitora entum suscipit rhoncus. Accusantium quam, ultricies eget id, aliquam eget nibh et. Maecen aliquam, risus at semper.
-            <i class="bx bxs-quote-alt-right quote-icon-right"></i>
-          </p>
-          <img src="assets/img/testimonials/testimonials-1.jpg" class="testimonial-img" alt="">
-          <h3>Saul Goodman</h3>
-          <h4>Ceo &amp; Founder</h4>
-        </div>
-
-        <div class="testimonial-item">
-          <p>
-            <i class="bx bxs-quote-alt-left quote-icon-left"></i>
-            Export tempor illum tamen malis malis eram quae irure esse labore quem cillum quid cillum eram malis quorum velit fore eram velit sunt aliqua noster fugiat irure amet legam anim culpa.
-            <i class="bx bxs-quote-alt-right quote-icon-right"></i>
-          </p>
-          <img src="assets/img/testimonials/testimonials-2.jpg" class="testimonial-img" alt="">
-          <h3>Sara Wilsson</h3>
-          <h4>Designer</h4>
-        </div>
-
-        <div class="testimonial-item">
-          <p>
-            <i class="bx bxs-quote-alt-left quote-icon-left"></i>
-            Enim nisi quem export duis labore cillum quae magna enim sint quorum nulla quem veniam duis minim tempor labore quem eram duis noster aute amet eram fore quis sint minim.
-            <i class="bx bxs-quote-alt-right quote-icon-right"></i>
-          </p>
-          <img src="assets/img/testimonials/testimonials-3.jpg" class="testimonial-img" alt="">
-          <h3>Jena Karlis</h3>
-          <h4>Store Owner</h4>
-        </div>
-
-        <div class="testimonial-item">
-          <p>
-            <i class="bx bxs-quote-alt-left quote-icon-left"></i>
-            Fugiat enim eram quae cillum dolore dolor amet nulla culpa multos export minim fugiat minim velit minim dolor enim duis veniam ipsum anim magna sunt elit fore quem dolore labore illum veniam.
-            <i class="bx bxs-quote-alt-right quote-icon-right"></i>
-          </p>
-          <img src="assets/img/testimonials/testimonials-4.jpg" class="testimonial-img" alt="">
-          <h3>Matt Brandon</h3>
-          <h4>Freelancer</h4>
-        </div>
-
-        <div class="testimonial-item">
-          <p>
-            <i class="bx bxs-quote-alt-left quote-icon-left"></i>
-            Quis quorum aliqua sint quem legam fore sunt eram irure aliqua veniam tempor noster veniam enim culpa labore duis sunt culpa nulla illum cillum fugiat legam esse veniam culpa fore nisi cillum quid.
-            <i class="bx bxs-quote-alt-right quote-icon-right"></i>
-          </p>
-          <img src="assets/img/testimonials/testimonials-5.jpg" class="testimonial-img" alt="">
-          <h3>John Larson</h3>
-          <h4>Entrepreneur</h4>
-        </div>
-
-      </div>
-
-    </div> -->
-    <!-- End Testimonials  -->
   </section>
-  <!-- End About Section -->
 
-  <!-- ======= Education Section ======= -->
-  <section id="services" class="services">
-    <div class="container">
-      <div class="section-title">
-        <h2>Education</h2>
-        <p>My Education</p>
+  <section id="work">
+    <div class="wrap">
+      <p class="eyebrow">Selected work</p>
+      <h2>AI products and builds</h2>
+      <div class="cards">
+        <article class="card">
+          <div class="meta">Internal · May 2026 – present</div>
+          <h3>Teams GenAI Assistant</h3>
+          <div class="stat-row"><span class="stat">25+ employees</span><span class="stat">75% of timesheets on time</span></div>
+          <p>An agentic Teams bot that lets employees handle timesheets, attendance and leave entirely through chat. Groq LLaMA 3.3 70B with tool calling turns plain requests into actions, and a per-timezone reminder engine replaced Power Automate.</p>
+          <div class="tags"><span class="tag">Bot Framework v4</span><span class="tag">Node.js</span><span class="tag">TypeScript</span><span class="tag">Tool calling</span><span class="tag">Entra ID SSO</span><span class="tag">Azure</span></div>
+        </article>
+        <article class="card">
+          <div class="meta">Softworks · Sep 2026 – present</div>
+          <h3>AI Recruitment Platform</h3>
+          <div class="stat-row"><span class="stat">3 → 5 resumes/day</span><span class="stat">+67% throughput</span></div>
+          <p>Automates recruitment from resume screening through onboarding. LangGraph runs the pipeline as stateful multi-step graphs with the Claude API screening resumes, backed by Playwright regression tests on every release.</p>
+          <div class="tags"><span class="tag">LangGraph</span><span class="tag">Claude API</span><span class="tag">React</span><span class="tag">Playwright</span></div>
+        </article>
+        <article class="card">
+          <div class="meta">Softworks · Jul 2026 – present</div>
+          <h3>Checkin</h3>
+          <div class="stat-row"><span class="stat">25+ daily users</span><span class="stat">₹0 LLM API cost</span></div>
+          <p>Employee check-in, project tracking and timesheets. LLMs run locally through Ollama, so employee data stays in-house with no external API dependency or per-call cost.</p>
+          <div class="tags"><span class="tag">Ollama</span><span class="tag">Node.js</span><span class="tag">SharePoint</span></div>
+        </article>
+        <article class="card">
+          <div class="meta">Softworks · Aug 2026 – present</div>
+          <h3>Authify Envora</h3>
+          <p>An AI DevOps operations platform. Operations workflows run as LangGraph agent graphs with Google Gemini as the reasoning model, traced and evaluated in LangSmith, with a React 3D operations floor view.</p>
+          <div class="tags"><span class="tag">LangGraph</span><span class="tag">Gemini</span><span class="tag">LangSmith</span><span class="tag">MongoDB</span></div>
+        </article>
+        <article class="card">
+          <div class="meta">Side project · Nov 2026</div>
+          <h3>Floorline</h3>
+          <p>An RFID office presence system: ESP32 + MFRC522 readers that buffer taps offline, a real-time Socket.IO backend, and a React dashboard with a live floor map, heatmaps, day replay and attendance export. Designed for India's DPDP Act 2023.</p>
+          <div class="tags"><span class="tag">ESP32</span><span class="tag">Socket.IO</span><span class="tag">React</span><span class="tag">Motion</span></div>
+          <a class="more" href="https://rfid-office-tracker.vercel.app/?demo" target="_blank" rel="noopener">Open the demo →</a>
+        </article>
+        <article class="card">
+          <div class="meta">Side project · Nov 2026</div>
+          <h3>CinePass 3D</h3>
+          <p>A movie booking app whose seat picker renders a live three.js view of the screen from the seat you choose, with spatial sound and a seat score built from viewing-angle guidelines.</p>
+          <div class="tags"><span class="tag">three.js</span><span class="tag">Web Audio</span><span class="tag">React</span><span class="tag">Vercel</span></div>
+          <a class="more" href="https://cinepass-3d.vercel.app/" target="_blank" rel="noopener">Open the live app →</a>
+        </article>
       </div>
-      <ul class="timeline">
-        <!-- SSLC -->
-        <li>
-          <div class="direction-r">
-            <div class="flag-wrapper">
-              <span class="flag">SSLC</span>
-              <span class="time-wrapper"><span class="time">2009 - 2010</span></span>
-            </div>
-            <div class="desc">
-              Completed SSLC at
-              <a href="https://goo.gl/maps/Rqq1hc4YbUFKhzQy8" target="_blank" title="View my school">
-                Government Higher Secondary School, Kalapatti,
-                Coimbatore-641035</a>
-              with
-              <em>
-                73%
-              </em>
-            </div>
-          </div>
-        </li>
+    </div>
+  </section>
 
-        <!-- HSLC -->
-        <li>
-          <div class="direction-l">
-            <div class="flag-wrapper">
-              <span class="flag">HSLC</span>
-              <span class="time-wrapper"><span class="time">2011 - 2012</span></span>
-            </div>
-            <div class="desc">
-              Completed HSLC at
-              <em>
-                <a href="https://goo.gl/maps/Rqq1hc4YbUFKhzQy8" target="_blank" title="View my school">
-                  Government Higher Secondary School, Kalapatti,
-                  Coimbatore-641035</a>
-              </em>
-              with
-              <em>
-                70%
-              </em>
-            </div>
-          </div>
-        </li>
+  <section id="how">
+    <div class="wrap">
+      <p class="eyebrow">How I work</p>
+      <h2>From a real problem to something people use</h2>
+      <div class="principles">
+        <div class="principle"><h3>Start with the workflow</h3><p>I sit with the people doing the work, map their steps and data, and only then decide where an agent or an LLM actually helps.</p></div>
+        <div class="principle"><h3>Ship to real users early</h3><p>Small, working releases in front of stakeholders, demoed often, so the product is shaped by usage rather than guesses.</p></div>
+        <div class="principle"><h3>Measure the model</h3><p>Evaluation runs, tracing and tool-calling accuracy checks before and after every change, so quality is a number and not a feeling.</p></div>
+        <div class="principle"><h3>Keep data and cost in check</h3><p>Local models when data must stay in-house, hosted models when they earn their cost, and SSO and access control from day one.</p></div>
+        <div class="principle"><h3>Own it end to end</h3><p>Front end, APIs, data, CI/CD and production support. Playwright tests and dry-run endpoints make releases safe to repeat.</p></div>
+      </div>
+    </div>
+  </section>
 
-        <!-- Item 3 -->
+  <section id="experience">
+    <div class="wrap">
+      <p class="eyebrow">Experience</p>
+      <h2>Where I've built</h2>
+      <ol class="timeline">
         <li>
-          <div class="direction-r">
-            <div class="flag-wrapper">
-              <span class="flag">Master of Science</span>
-              <span class="time-wrapper"><span class="time">2012 - 2017</span></span>
-            </div>
-            <div class="desc">
-              Completed Master of Science in software Systems (5 years
-              integrated) at
-              <em>
-                <a href="https://goo.gl/maps/Q9gVxWggRhYfpL197" target="_blank" title="View my college">
-                  KG College of Arts And Science, Saravanampatti,
-                  Coimbatore-641035
-                </a>
-              </em>
-              with
-              <em>
-                <a href="https://drive.google.com/file/d/1I6Ut7IybFqz5AjX3ozRby-co7-cidKAO/view?usp=sharing"
-                  target="_blank" title="View my degree certificate">
-                  First class with distinction
-                </a>
-              </em>
-            </div>
-          </div>
+          <div class="tl-head"><h3><a href="https://softworkstech.com/" target="_blank" rel="noopener">Softworks Technologies</a></h3><span class="tl-when">Apr 2022 – present</span></div>
+          <p class="tl-role">Technical Lead (Apr 2025 – present) · Senior Software Engineer (Apr 2022 – Mar 2025)</p>
+          <ul>
+            <li><b>GenAI products:</b> Teams GenAI Assistant, AI Recruitment Platform, Checkin and Authify Envora, built and shipped end to end.</li>
+            <li><b>PSR Mobile App:</b> re-architected a Power Apps reporting app as a Flutter iOS/Android app with full feature parity.</li>
+            <li><b>Therapist Billing Platform (US client):</b> Angular and NestJS billing, invoicing and insurance claims with automated MongoDB reporting jobs.</li>
+            <li><b>SMART IRB (NCATS / NIH):</b> Angular 17 UI and NestJS/TypeORM APIs for the national single-IRB review platform.</li>
+            <li><b>Appointment Booking System:</b> Angular PWA for 100+ global clients; led a 15-person offshore team's releases and incident response.</li>
+          </ul>
         </li>
+        <li>
+          <div class="tl-head"><h3><a href="https://www.pinnacleseven.com/" target="_blank" rel="noopener">Pinnacle Seven Technologies</a></h3><span class="tl-when">Mar 2016 – Mar 2022</span></div>
+          <p class="tl-role">Software Engineer · Junior Software Engineer · Intern</p>
+          <ul>
+            <li><b>ChildTrack Platform:</b> Angular front end for a child-records platform used by schools, NGOs and healthcare groups across 100+ clients.</li>
+            <li><b>Satellite Communications ERP:</b> custom Odoo modules in Python/BackboneJS with Google Charts analytics.</li>
+            <li><b>Supply Chain Management:</b> Angular 2 UI, REST integration and CI/CD deployments.</li>
+          </ul>
+        </li>
+        <li>
+          <div class="tl-head"><h3><a href="https://www.npmjs.com/package/sn-navbar-b" target="_blank" rel="noopener">sn-navbar-b</a></h3><span class="tl-when">Open source · npm</span></div>
+          <p class="tl-role">Published npm package</p>
+          <ul><li>A fixed, responsive, customisable Bootstrap navbar module for Angular + Bootstrap applications.</li></ul>
+        </li>
+        <li>
+          <div class="tl-head"><h3>M.Sc. Software Systems</h3><span class="tl-when">2012 – 2017</span></div>
+          <p class="tl-role">KG College of Arts and Science, Coimbatore · 5-year integrated</p>
+          <ul><li>First class with distinction (79%).</li></ul>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="toolbox">
+    <div class="wrap">
+      <p class="eyebrow">Toolbox</p>
+      <h2>What I build with</h2>
+      <div class="toolbox">
+        <div class="tool-group"><h3>GenAI &amp; agents</h3><div class="tags"><span class="tag">LangGraph</span><span class="tag">LangChain</span><span class="tag">LangSmith</span><span class="tag">Claude API</span><span class="tag">Google Gemini</span><span class="tag">Groq · LLaMA 3.3 70B</span><span class="tag">Ollama</span><span class="tag">Tool calling</span><span class="tag">LLM evaluation</span><span class="tag">Bot Framework</span></div></div>
+        <div class="tool-group"><h3>Backend</h3><div class="tags"><span class="tag">Python</span><span class="tag">Node.js</span><span class="tag">TypeScript</span><span class="tag">NestJS</span><span class="tag">Express</span><span class="tag">Socket.IO</span><span class="tag">REST · OpenAPI</span><span class="tag">TypeORM</span><span class="tag">Flyway</span></div></div>
+        <div class="tool-group"><h3>Frontend &amp; mobile</h3><div class="tags"><span class="tag">React</span><span class="tag">Angular 2–17+</span><span class="tag">Vite</span><span class="tag">three.js</span><span class="tag">Motion</span><span class="tag">PWA</span><span class="tag">Flutter</span><span class="tag">React Native</span></div></div>
+        <div class="tool-group"><h3>Data &amp; cloud</h3><div class="tags"><span class="tag">PostgreSQL</span><span class="tag">MongoDB</span><span class="tag">MySQL</span><span class="tag">SQLite</span><span class="tag">Supabase</span><span class="tag">SharePoint</span><span class="tag">Azure App Service</span><span class="tag">AWS</span><span class="tag">Vercel</span><span class="tag">Docker</span><span class="tag">GitHub Actions</span></div></div>
+        <div class="tool-group"><h3>Identity &amp; testing</h3><div class="tags"><span class="tag">Entra ID · Teams SSO</span><span class="tag">OAuth</span><span class="tag">Auth0</span><span class="tag">Playwright</span></div></div>
+        <div class="tool-group"><h3>Ways of working</h3><div class="tags"><span class="tag">Requirements gathering</span><span class="tag">Stakeholder demos</span><span class="tag">Agile · Scrum</span><span class="tag">Team leadership</span><span class="tag">ESP32 · RFID prototyping</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap contact">
+      <div>
+        <p class="eyebrow">Contact</p>
+        <h2>Let's build something useful</h2>
+        <p class="muted">Open to AI product engineering roles and collaborations. Email is the fastest way to reach me.</p>
+      </div>
+      <ul class="contact-list">
+        <li><a href="mailto:santhosh.swengineer@gmail.com">Email <span>santhosh.swengineer@gmail.com</span></a></li>
+        <li><a href="https://www.linkedin.com/in/santhosh-natarajan-0b67847a/" target="_blank" rel="noopener me">LinkedIn <span>santhosh-natarajan</span></a></li>
+        <li><a href="https://github.com/santhosh-natarajan" target="_blank" rel="noopener me">GitHub <span>@santhosh-natarajan</span></a></li>
+        <li><a href="assets/Santhosh_N_Resume.pdf" target="_blank" rel="noopener">Resume <span>PDF · Dec 2026</span></a></li>
       </ul>
     </div>
   </section>
-  <!-- End Education Section -->
-  <!-- ======= Recognition Section ======= -->
-  <section id="recognition" class="services">
-    <div class="container">
-      <div class="section-title">
-        <h2>Recognition</h2>
-        <p>Apperciations & Recognitions</p>
-      </div>
-      <div class="container">
-        <div id="myCarousel" class="carousel slide" data-ride="carousel">
-          <!--Navigation indicators-->
-          <ol class="carousel-indicators">
-            <li data-target="#myCarousel" data-slide-to="0" class="active"></li>
-            <li data-target="#myCarousel" data-slide-to="1"></li>
-            <li data-target="#myCarousel" data-slide-to="2"></li>
-          </ol>
-          <!--Wrapper for slides-->
-          <div class="carousel-inner">
-            <div class="item active">
-              <img src="https://via.placeholder.com/1200x600.png" alt="Los Angeles" style="width: 100%" />
-              <div class="carousel-caption">
-                <h3>Recognition title</h3>
-                <p>Year</p>
-                <p>Description</p>
-              </div>
-            </div>
+</main>
 
-            <div class="item">
-              <img src="https://via.placeholder.com/1200x600.png" alt="Chicago" style="width: 100%" />
-              <div class="carousel-caption">
-                <h3>Recognition title</h3>
-                <p>Year</p>
-                <p>Description</p>
-              </div>
-            </div>
-
-            <div class="item">
-              <img src="https://via.placeholder.com/1200x600.png" alt="New york" style="width: 100%" />
-              <div class="carousel-caption">
-                <h3>Recognition title</h3>
-                <p>Year</p>
-                <p>Description</p>
-              </div>
-            </div>
-          </div>
-          <!--Left and right controls-->
-          <a class="left carousel-control" href="#myCarousel" data-slide="prev">
-            <span class="glyphicon glyphicon-chevron-left"></span>
-            <span class="sr-only">Previous</span>
-          </a>
-          <a class="right carousel-control" href="#myCarousel" data-slide="next">
-            <span class="glyphicon glyphicon-chevron-right"></span>
-            <span class="sr-only">Next</span>
-          </a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section id="projects">
-    <div class="container">
-      <div class="jumbotron" style="color: black">
-        <h1>#1 NPM</h1>
-        <h2 style="color: #18d26e">SnNavbarB</h2>
-        <p>
-          This module gives the top fixed, responsive and custom bootstrap
-          navbar for the angular + bootstrap applications
-        </p>
-        <p>
-          <a class="btn btn-primary btn-lg primary-color" href="https://www.npmjs.com/package/sn-navbar-b"
-            target="_blank">View Package
-          </a>
-        </p>
-      </div>
-    </div>
-  </section>
-  <!-- End Recognition Section -->
-
-  <!-- ======= Resume Section ======= -->
-  <section id="resume" class="resume">
-    <div class="container">
-      <div class="section-title">
-        <h2>Resume</h2>
-        <p>Check My Resume</p>
-      </div>
-
-      <div class="row">
-        <div class="col-lg-12">
-          <div class="center-div">
-           <iframe src="https://drive.google.com/file/d/1tmlkuyGbGtqIoqZK57kxLCZbh3KLh9Af/preview" width="640" height="480" allow="autoplay"></iframe>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-  <!-- End Resume Section -->
-
-
-  <!-- ======= Contact Section ======= -->
-  <section id="contact" class="contact">
-    <div class="container">
-      <div class="section-title">
-        <h2>Contact</h2>
-        <p>Contact Me</p>
-      </div>
-
-      <div class="row mt-2">
-        <div class="col-md-6 d-flex align-items-stretch">
-          <div class="info-box">
-            <i class="bx bx-map"></i>
-            <h3>My Address</h3>
-            <p>3/21, Bharathy Street, Vilankurichi, Coimbatore - 641035,TN</p>
-          </div>
-        </div>
-
-        <div class="col-md-6 mt-4 mt-md-0 d-flex align-items-stretch">
-          <div class="info-box">
-            <i class="bx bx-share-alt"></i>
-            <h3>Social Profiles</h3>
-            <div class="social-links">
-              <a href="https://github.com/santhosh-natarajan" class="twitter" target="blank"><i
-                  class="icofont-github"></i></a>
-              <!-- <a href="#" class="facebook"><i class="icofont-facebook"></i></a> -->
-              <a href="https://stackoverflow.com/users/8854490/sanzmalz" class="instagram" target="blank"><i
-                  class="icofont-stack-overflow"></i></a>
-              <a href="https://santhosh-natarajan.blogspot.com" class="google-plus" target="blank"><i
-                  class="icofont-blogger"></i></a>
-              <a href="https://www.linkedin.com/in/santhosh-natarajan-0b67847a/" class="linkedin" target="blank"><i
-                  class="icofont-linkedin"></i></a>
-            </div>
-          </div>
-        </div>
-
-        <div class="col-md-6 mt-4 d-flex align-items-stretch">
-          <div class="info-box">
-            <i class="bx bx-envelope"></i>
-            <h3>Email Me</h3>
-            <p>santhosh.swengineer@gmail.com</p>
-          </div>
-        </div>
-        <div class="col-md-6 mt-4 d-flex align-items-stretch">
-          <div class="info-box">
-            <i class="bx bx-phone-call"></i>
-            <h3>Call Me</h3>
-            <a href="tel:+91 9566464807">+91 9566464807</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-  <!-- End Contact Section -->
-
-  <div class="credits">
-    v1.1.0
-    <!-- You can delete the links only if you purchased the pro version. -->
-    <!-- Licensing information: https://bootstrapmade.com/license/ -->
-    <!-- Purchase the pro version with working PHP/AJAX contact form: https://bootstrapmade.com/personal-free-resume-bootstrap-template/ -->
-    <!-- Designed by <a href="https://bootstrapmade.com/">BootstrapMade</a> -->
+<footer>
+  <div class="wrap">
+    <span>© <span id="year">2026</span> Santhosh Natarajan</span>
+    <span>v2.0.0 · <a href="llms.txt">llms.txt</a></span>
   </div>
+</footer>
 
-
-  <!-- Vendor JS Files -->
-  <script src="assets/vendor/jquery/jquery.min.js"></script>
-  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-  <script src="assets/vendor/jquery.easing/jquery.easing.min.js"></script>
-  <script src="assets/vendor/php-email-form/validate.js"></script>
-  <script src="assets/vendor/waypoints/jquery.waypoints.min.js"></script>
-  <script src="assets/vendor/counterup/counterup.min.js"></script>
-  <script src="assets/vendor/owl.carousel/owl.carousel.min.js"></script>
-  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
-  <script src="assets/vendor/venobox/venobox.min.js"></script>
-
-  <!-- Template Main JS File -->
-  <script src="assets/js/main.js"></script>
+<script>
+  (function () {
+    var root = document.documentElement;
+    document.getElementById("theme-toggle").addEventListener("click", function () {
+      var next = root.dataset.theme === "dark" ? "light" : "dark";
+      root.dataset.theme = next;
+      try { localStorage.setItem("theme", next); } catch (e) {}
+    });
+    document.getElementById("year").textContent = new Date().getFullYear();
+  })();
+</script>
 </body>
-
 </html>

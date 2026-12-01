@@ -1,0 +1,35 @@
+# Santhosh Natarajan
+
+> Technical Lead and AI Product Engineer in Coimbatore, India. 9+ years building production software, now shipping GenAI products end to end: agentic LangGraph workflows on Claude and Gemini, tool-calling assistants used by employees every day, and local-LLM apps that keep data in-house. Currently at Softworks Technologies.
+
+## Profile
+
+- [Bio site](https://santhosh-natarajan.github.io/bio/): single-page profile with work, experience and toolbox
+- [Resume (PDF, Dec 2026)](https://santhosh-natarajan.github.io/bio/assets/Santhosh_N_Resume.pdf)
+- [LinkedIn](https://www.linkedin.com/in/santhosh-natarajan-0b67847a/)
+- [GitHub](https://github.com/santhosh-natarajan)
+- Email: santhosh.swengineer@gmail.com
+
+## Selected work
+
+- Teams GenAI Assistant (May 2026 – present): agentic Microsoft Teams bot (Bot Framework v4, Node.js/TypeScript, Groq LLaMA 3.3 70B with tool calling) that lets 25+ employees handle timesheets, attendance and leave through chat. A per-timezone reminder engine replaced Power Automate; 75% of timesheets are submitted on time.
+- AI Recruitment Platform (Sep 2026 – present): LangGraph agent workflows with the Claude API screening resumes; recruiter throughput rose from 3 to 5 resumes a day (+67%). React/TypeScript front end, Playwright regression tests.
+- Checkin (Jul 2026 – present): employee check-in, project tracking and timesheets for 25+ daily users. LLMs run locally via Ollama, so data stays in-house with ₹0 external LLM API cost.
+- Authify Envora (Aug 2026 – present): AI DevOps operations platform built as LangGraph agent graphs with Google Gemini, traced and evaluated with LangSmith.
+- Floorline (Nov 2026): RFID office presence system with ESP32 + MFRC522 readers, a Socket.IO backend and a React live floor dashboard; designed for India's DPDP Act 2023. Demo: https://rfid-office-tracker.vercel.app/?demo
+- CinePass 3D (Nov 2026): movie booking app with a live three.js view from the chosen seat and spatial sound. Live: https://cinepass-3d.vercel.app/
+
+## Experience
+
+- Softworks Technologies, Apr 2022 – present: Technical Lead (Apr 2025 – present), Senior Software Engineer (Apr 2022 – Mar 2025). GenAI products above, plus a Flutter PSR mobile app, a US therapist billing platform (Angular/NestJS/MongoDB), SMART IRB for NCATS/NIH (Angular 17, NestJS, PostgreSQL) and an Angular PWA booking system for 100+ global clients, leading a 15-person offshore team.
+- Pinnacle Seven Technologies, Mar 2016 – Mar 2022: Software Engineer, Junior Software Engineer, Intern. ChildTrack platform (100+ clients), satellite communications ERP on Odoo, supply chain management UI.
+- Open source: sn-navbar-b, an npm package providing a responsive Bootstrap navbar for Angular (https://www.npmjs.com/package/sn-navbar-b).
+- Education: M.Sc. Software Systems (5-year integrated), KG College of Arts and Science, Coimbatore, 2017, first class with distinction.
+
+## Skills
+
+GenAI & agents: LangGraph, LangChain, LangSmith, Claude API, Google Gemini, Groq, Ollama, tool calling, LLM evaluation, Microsoft Bot Framework.
+Backend: Python, Node.js, TypeScript, NestJS, Express, Socket.IO, REST/OpenAPI, TypeORM, Flyway.
+Frontend & mobile: React, Angular, Vite, three.js, Motion, PWA, Flutter, React Native.
+Data & cloud: PostgreSQL, MongoDB, MySQL, SQLite, Supabase, SharePoint, Azure App Service, AWS, Vercel, Docker, GitHub Actions.
+Identity & testing: Microsoft Entra ID / Teams SSO, OAuth, Auth0, Playwright.
